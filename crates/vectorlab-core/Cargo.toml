@@ -1,10 +1,15 @@
 [package]
 name = "vectorlab-core"
+description = "Educational mathematical primitives for VectorLab. Not for production cryptography."
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 license.workspace = true
 repository.workspace = true
-description = "Core mathematical types and operations for VectorLab"
+publish = false
 
-[dependencies]
+[lints]
+workspace = true
 
+[dev-dependencies]
+proptest.workspace = true
